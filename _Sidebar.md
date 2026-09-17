@@ -1,4 +1,5 @@
 [[Home]]
+[[Arquitectura y funcionamiento]]
 [[Flujo de trabajo Git]]
 [[Gestión de issues]]
 [[Pull Requests y revisión]]

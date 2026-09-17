@@ -18,6 +18,7 @@ Bienvenidos a la wiki de **El Pizarrón del DT**. Este espacio define **cómo tr
 
 | Tema | Página |
 |---|---|
+| Cómo está armado y cómo funciona el sistema | [Arquitectura y funcionamiento](Arquitectura-y-funcionamiento.md) |
 | Ramas, commits y reglas de git | [Flujo de trabajo Git](Flujo-de-trabajo-Git.md) |
 | Crear y gestionar issues | [Gestión de issues](Gestion-de-issues.md) |
 | Abrir PRs y revisar código | [Pull Requests y revisión](Pull-Requests-y-revision.md) |
